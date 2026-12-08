@@ -14,18 +14,24 @@ As part of a class project I redesigned an automobile air-conditioning system to
 
 >> Thermodynamic States
 
-<div style="overflow-x: auto;" markdown="1">
+| Property | State 1 | State 2s | State 2 | State 3 | State 4 |
+|:---|---:|---:|---:|---:|---:|
+| Pressure (bar) | 3.73 | 13.02 | 13.02 | 13.02 | 3.73 |
+| Temperature (°C) | 5 | 50 | — | 50 | 5 |
+| Enthalpy (kJ/kg) | 366.5200 | 388.59 | 395.95 | 269.8500 | 269.8500 |
+| Entropy (kJ/kg·K) | 1.5987 | 1.5987 | — | — | — |
+| Specific volume (m³/kg) | 0.0482 | — | — | — | — |
+| Quality | 1 | 0.97222 | — | 0 | 0.3958503 |
 
-| State | Phase | $P$ (bar) | $T$ (°C) | $h$ (kJ/kg) | $s$ (kJ/kg·K) | $v$ (m³/kg) | $x$ |
-|:---:|:---|---:|---:|---:|---:|---:|---:|
-| 1 | Sat. vapor | 3.73 | 5 | 366.5200 | 1.5987 | 0.0482 | 1 |
-| 2s | Sat. mixture | 13.02 | 50 | 388.59 | 1.5987 | — | 0.97222 |
-| 2 | Superheated | 13.02 | — | 395.95 | — | — | — |
-| 3 | Sat. liquid | 13.02 | 50 | 269.8500 | — | — | 0 |
-| 4 | Sat. mixture | 3.73 | 5 | 269.8500 | — | — | 0.3958503 |
-{: .thermo-table}
+**State descriptions:**
 
-</div>
+- **State 1:** Saturated vapor, compressor inlet.
+- **State 2s:** Saturated mixture, isentropic compressor outlet.
+- **State 2:** Superheated vapor, actual compressor outlet.
+- **State 3:** Saturated liquid, condenser outlet.
+- **State 4:** Saturated mixture, expansion valve outlet.
+
+All pressures are absolute.
 
 ## Performance Metrics
 
