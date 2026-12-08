@@ -8,11 +8,9 @@ image: /assets/images/function-graph.png
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
 
-As part of a class project I redesigned an automobile air-conditioning system to use a different refrigirant. The system is redesigned to use R-1234yf instead of R-134a. It functions as a semi-drop-in replacement for the old system as it operates at the same evaporator temperature and provides the same cooling capacity. The results sumarize what in the system changes while the cooling service remains constant.
+As part of a class project, I redesigned an automobile air-conditioning system to use a different refrigerant. The system is redesigned to use R-1234yf instead of R-134a. It functions as a replacement for the old system as it operates at the same evaporator temperature and provides the same cooling capacity. The results summarize how the system changes while the cooling service remains constant.
 
 ## R-1234yf Thermodynamic States
-
->> Thermodynamic States
 
 | Property | State 1 | State 2s | State 2 | State 3 | State 4 |
 |:---|---:|---:|---:|---:|---:|
@@ -37,23 +35,26 @@ All pressures are absolute.
 
 | Quantity | R-134a | R-1234yf | Change |
 |---|---:|---:|---:|
-| Evaporator cooling capacity (kW) | 6.50 | 6.50 | — |
-| Evaporator temperature (°C) | 5 | 5 | — |
-| Condenser temperature (°C) | 50 | 50 | — |
+| Evaporator cooling capacity (kW) | 6.50 | 6.50 | 0% |
+| Evaporator temperature (°C) | 5 | 5 | 0% |
+| Condenser temperature (°C) | 50 | 50 | 0% |
 | Evaporator pressure (bar abs.) | 3.626 | 3.73 | +0.104 bar |
 | Condenser pressure (bar abs.) | 13.189 | 13.02 | −0.1690 bar |
 | Refrigeration effect (kJ/kg) | 129.20 | 96.6700 | — |
 | Refrigerant mass flow rate (kg/s) | 0.05031 | 0.0672 | +33.6% |
 | Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.95 | — |
 | Compressor power (kW) | 1.79 | 1.98 | +10.6% |
-| Cooling coefficient of performance (COP) | 3.63 | 3.28 | −9.64% |
+| Cooling coefficient of performance | 3.63 | 3.28 | −9.64% |
 | Condenser heat rejection (kW) | 8.29 | 8.48 | +2.29% |
 | Compressor inlet volumetric flow rate (m³/h) | 10.19 | 11.7 | +14.8% |
 | Compressor pressure ratio | 3.64 | 3.491 | — |
 | Expansion valve outlet quality | 0.329 | 0.3958503 | — |
 | Required compressor displacement | — | — | +14.8% |
 
+## Engineering Summary
 
+The new refrigerant has a lower refrigiration effect per unit mass, and therefore is must have a faster mass flow by 33.6% rate to keep up with the old design. Consequently, the compressors volume displacement must rise by 14.8% to accomodate the changes. Valves must also be checked in order to ensure they can accomodate the larger flow, and the condensor needs to be able to reject more heat. Overall the design is less efficient, with the COP for cooling reduced by 9.64%.
+:
 ## Calculations PDF
 
 Calculations to obtain solutions are seen below.
