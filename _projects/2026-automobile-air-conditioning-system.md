@@ -10,7 +10,42 @@ imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(
 
 As part of a class project I redesigned an automobile air-conditioning system to use a different refrigirant. The system is redesigned to use R-1234yf instead of R-134a. It functions as a semi-drop-in replacement for the old system as it operates at the same evaporator temperature and provides the same cooling capacity. The results sumarize what in the system changes while the cooling service remains constant.
 
-Calculations to obtain solutions are ween below.
+## R-1234yf Thermodynamic States
+
+>> Thermodynamic States
+
+| State | Description | Pressure (bar abs.) | Temperature (°C) | Enthalpy (kJ/kg) | Entropy (kJ/kg·K) | Specific Volume (m³/kg) | Quality |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.5200 | 1.5987 | 0.0482 | 1 |
+| 2s | Isentropic compressor outlet, saturated mixture | 13.02 | 50 | 388.59 | 1.5987 | — | 0.97222 |
+| 2 | Actual compressor outlet, superheated vapor | 13.02 | — | 395.95 | — | — | — |
+| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.8500 | — | — | 0 |
+| 4 | Expansion valve outlet, saturated mixture | 3.73 | 5 | 269.8500 | — | — | 0.3958503 |
+
+## Performance Metrics
+
+| Quantity | R-134a | R-1234yf | Change |
+|---|---:|---:|---:|
+| Evaporator cooling capacity (kW) | 6.50 | 6.50 | — |
+| Evaporator temperature (°C) | 5 | 5 | — |
+| Condenser temperature (°C) | 50 | 50 | — |
+| Evaporator pressure (bar abs.) | 3.626 | 3.73 | +0.104 bar |
+| Condenser pressure (bar abs.) | 13.189 | 13.02 | −0.1690 bar |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.6700 | — |
+| Refrigerant mass flow rate (kg/s) | 0.05031 | 0.0672 | +33.6% |
+| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.95 | — |
+| Compressor power (kW) | 1.79 | 1.98 | +10.6% |
+| Cooling coefficient of performance (COP) | 3.63 | 3.28 | −9.64% |
+| Condenser heat rejection (kW) | 8.29 | 8.48 | +2.29% |
+| Compressor inlet volumetric flow rate (m³/h) | 10.19 | 11.7 | +14.8% |
+| Compressor pressure ratio | 3.64 | 3.491 | — |
+| Expansion valve outlet quality | 0.329 | 0.3958503 | — |
+| Required compressor displacement | — | — | +14.8% |
+
+
+## Calculations PDF
+
+Calculations to obtain solutions are seen below.
 
 <iframe
     src="{{ '/assets/pdfs/automobile-ac-calculations.pdf' | relative_url }}"
