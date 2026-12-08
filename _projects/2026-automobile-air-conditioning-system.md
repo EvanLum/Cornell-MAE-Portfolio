@@ -14,13 +14,18 @@ As part of a class project I redesigned an automobile air-conditioning system to
 
 >> Thermodynamic States
 
-| State | Description | Pressure (bar abs.) | Temperature (°C) | Enthalpy (kJ/kg) | Entropy (kJ/kg·K) | Specific Volume (m³/kg) | Quality |
-|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.5200 | 1.5987 | 0.0482 | 1 |
-| 2s | Isentropic compressor outlet, saturated mixture | 13.02 | 50 | 388.59 | 1.5987 | — | 0.97222 |
-| 2 | Actual compressor outlet, superheated vapor | 13.02 | — | 395.95 | — | — | — |
-| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.8500 | — | — | 0 |
-| 4 | Expansion valve outlet, saturated mixture | 3.73 | 5 | 269.8500 | — | — | 0.3958503 |
+<div style="overflow-x: auto;" markdown="1">
+
+| State | Phase | $P$ (bar) | $T$ (°C) | $h$ (kJ/kg) | $s$ (kJ/kg·K) | $v$ (m³/kg) | $x$ |
+|:---:|:---|---:|---:|---:|---:|---:|---:|
+| 1 | Sat. vapor | 3.73 | 5 | 366.5200 | 1.5987 | 0.0482 | 1 |
+| 2s | Sat. mixture | 13.02 | 50 | 388.59 | 1.5987 | — | 0.97222 |
+| 2 | Superheated | 13.02 | — | 395.95 | — | — | — |
+| 3 | Sat. liquid | 13.02 | 50 | 269.8500 | — | — | 0 |
+| 4 | Sat. mixture | 3.73 | 5 | 269.8500 | — | — | 0.3958503 |
+{: .thermo-table}
+
+</div>
 
 ## Performance Metrics
 
