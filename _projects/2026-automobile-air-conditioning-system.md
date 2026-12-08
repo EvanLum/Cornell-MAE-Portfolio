@@ -4,8 +4,8 @@ title: Automobile Air-Conditioning System
 description: Class project with thermodynamics
 technologies:
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/function-graph.png
-imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
+image: /assets/images/toyota-corolla.jpg
+imagealt: Front view of a 2020 Toyota Corolla SE.
 ---
 
 As part of a class project, I redesigned an automobile air-conditioning system to use a different refrigerant. The system is redesigned to use R-1234yf instead of R-134a. It functions as a replacement for the old system as it operates at the same evaporator temperature and provides the same cooling capacity. The results summarize how the system changes while the cooling service remains constant.
@@ -68,3 +68,7 @@ Calculations to obtain solutions are seen below.
 </iframe>
 
 [Download calculations (PDF)]({{ '/assets/pdfs/automobile-ac-calculations.pdf' | relative_url }})
+
+---
+
+*Image credit: [2020 Toyota Corolla SE](https://commons.wikimedia.org/wiki/File:2020_Toyota_Corolla_SE,_front_2.29.20.jpg) by [Kevauto](https://commons.wikimedia.org/wiki/User:Kevauto), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
