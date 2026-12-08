@@ -53,8 +53,8 @@ All pressures are absolute.
 
 ## Engineering Summary
 
-The new refrigerant has a lower refrigiration effect per unit mass, and therefore is must have a faster mass flow by 33.6% rate to keep up with the old design. Consequently, the compressors volume displacement must rise by 14.8% to accomodate the changes. Valves must also be checked in order to ensure they can accomodate the larger flow, and the condensor needs to be able to reject more heat. Overall the design is less efficient, with the COP for cooling reduced by 9.64%.
-:
+The new refrigerant has a lower refrigiration effect per unit mass, and therefore is must have a higher mass flow by 33.6% rate to keep up with the old design. Consequently, the compressor's volume displacement must rise by 14.8% to accommodate the changes, assuming constant rotational speed and volumetric efficiency. Valves must also be checked in order to ensure they can accommodate the larger flow, and the condenser needs to be able to reject more heat by 2.29%, and it will require a power increase of 10.6% to do so. Overall the design is less efficient, with the COP for cooling reduced by 9.64%.
+
 ## Calculations PDF
 
 Calculations to obtain solutions are seen below.
