@@ -8,7 +8,7 @@ image: /assets/images/footbridge.jpg
 imagealt: Wooden pedestrian truss footbridge spanning a river in Transylvania, Romania.
 ---
 
-As part of a class project in ENGRD 2020, I analyzed a steel truss footbridge under its own weight and an applied pedestrian load. The design spans 12 m and uses a 2 m wide deck supported by two side trusses. I used equilibrium and the method of joints to determine support reactions and internal member forces, then evaluated deck bending stresses and deflection using beam theory and virtual work.
+As part of a class project in ENGRD 2020, I designed footbridge to cross an Ithaca gorge while supporting an applied pedestrian load. The design spans 12 meters and has a 2 meter wide space to walk. It is supported by trusses on the side of the bridge, and pedestrains walk on a large steel deck. I used equilibrium and the method of joints to determine support reactions and internal member forces, then evaluated deck bending stresses and deflection using beam theory and virtual work.
 
 ## Bridge Configuration
 
@@ -17,10 +17,6 @@ As part of a class project in ENGRD 2020, I analyzed a steel truss footbridge un
 | Total span | 12 m |
 | Truss height | 2 m |
 | Deck width | 2 m |
-| Deck thickness | 15 mm |
-| Diagonal member length | 3.606 m |
-| Square hollow section outer dimensions | 200 mm x 200 mm |
-| Hollow section wall thickness | 5 mm |
 | Material | Structural steel |
 | Yield strength | 250 MPa |
 | Young's modulus | 200 GPa |
@@ -28,13 +24,12 @@ As part of a class project in ENGRD 2020, I analyzed a steel truss footbridge un
 | Allowable normal stress | 125 MPa |
 | Total applied load | 30 kN |
 
-The truss model has lower joints A, B, and C at 0, 6, and 12 m, with upper joints D and E at 3 and 9 m. Self-weight and the applied load are represented as equivalent joint loads for the truss analysis.
 
 ## Internal Member Forces
 
 The following values are reported in the calculations PDF for the combined model of the two side trusses.
 
-| Member | Force magnitude (kN) | Loading |
+| Member | Force magnitude (kN) | Sense |
 |:---|---:|:---|
 | AB | 31.95 | Tension |
 | AD | 38.40 | Compression |
@@ -44,8 +39,7 @@ The following values are reported in the calculations PDF for the combined model
 | CE | 38.40 | Compression |
 | DE | 57.94 | Compression |
 
-Symmetry produces equal vertical support reactions of approximately 38.63 kN at A and C, with no horizontal support reaction under the modeled vertical loading.
-
+Symmetry produces equal vertical support reactions of approximately 38.63 kN at A and C, with no nonzero horizontal support reaction.
 ## Bending and Deflection Results
 
 | Quantity | Reported result |
@@ -60,7 +54,9 @@ Symmetry produces equal vertical support reactions of approximately 38.63 kN at 
 
 ## Engineering Summary
 
-The upper chord DE carries the largest compressive force, while the lower chords AB and BC carry tension. The reported axial-force and deck bending checks remain below the allowable values based on a factor of safety of 2 against yielding. The sum of the local deck and truss displacement magnitudes is approximately 4.43 mm, below the specified 25 mm limit. These results summarize the coursework model and its yielding and deflection checks; compression-member buckling and connection design would require additional analysis.
+The main analysis performed here is one of the truss structure, modeled as two force members connected by ideal pins. Additionally some other design failure modes were analyzed in order to gather information about possible deflection. The design process consisted of picking a reasonably small truss structure without adding unnecesairy two-force members. Then the material was selected to maximize strength. Following that cross sectional shapes were chosen to minimize weight in the design.
+
+The total modeled mass of the bridge, including the steel deck and both side trusses, is approximately 4,817 kg. This gives a self-weight of approximately 47.26 kN, which was added to the 30 kN pedestrian load when performing calculations.
 
 ## Calculations PDF
 
