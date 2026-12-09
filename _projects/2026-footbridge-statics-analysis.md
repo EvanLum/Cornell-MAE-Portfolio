@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Footbridge Statics Analysis
+title: Footbridge Statics Design
 description: Class project with statics and mechanics of solids
 technologies:
 featured: false   # change to true to always show this project on your home page
@@ -54,7 +54,7 @@ Symmetry produces equal vertical support reactions of approximately 38.63 kN at 
 
 ## Engineering Summary
 
-The main analysis performed here is one of the truss structure, modeled as two force members connected by ideal pins. Additionally some other design failure modes were analyzed in order to gather information about possible deflection. The design process consisted of picking a reasonably small truss structure without adding unnecesairy two-force members. Then the material was selected to maximize strength. Following that cross sectional shapes were chosen to minimize weight in the design.
+The main analysis performed here is one of the truss structure, modeled as two force members connected by ideal pins. Additionally some other design failure modes were analyzed in order to gather information about possible deflection. The design process consisted of picking a reasonably small truss structure without adding unnecesairy two-force members. Then the material was selected to maximize strength. Following that cross sectional shapes were chosen to minimize weight in the design. I also made sure the bridge has space for people to walk on, and included a deck as a differnt kind of two-force member in my analysis.
 
 The total modeled mass of the bridge, including the steel deck and both side trusses, is approximately 4,817 kg. This gives a self-weight of approximately 47.26 kN, which was added to the 30 kN pedestrian load when performing calculations.
 
